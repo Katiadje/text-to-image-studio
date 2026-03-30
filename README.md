@@ -10,25 +10,24 @@ app_port: 7860
 
 # 🎨 Text to Image Studio
 
-Une application **Text-to-Image** full-stack construite avec **FastAPI + React**, propulsée par les modèles **Stable Diffusion** via l'API Hugging Face Inference.
+Une application **Text-to-Image** full-stack construite avec **FastAPI + React**, propulsée par les modèles **FLUX.1** via l'API Hugging Face Inference.
 
 ## Stack technique
 
 - **Backend** : Python / FastAPI
 - **Frontend** : React 18 + Vite
-- **IA** : Stable Diffusion 2.1, SDXL, Dreamlike Photoreal (via HF Inference API)
+- **IA** : FLUX.1 Schnell, FLUX.1 Dev (via HF Inference Router)
 - **Déploiement** : Docker / Hugging Face Spaces
 
 ## Fonctionnalités
 
 - 🖼️ Génération d'images depuis un prompt texte
-- 🎛️ Paramètres avancés (negative prompt, steps, guidance scale, modèle)
+- 🤖 Choix entre FLUX.1 Schnell (rapide) et FLUX.1 Dev (haute qualité)
 - 📥 Téléchargement direct des images générées
-- 🕘 Historique des 4 dernières générations
+- 🕘 Historique des dernières générations
 - ⚡ Interface réactive avec états de chargement
 
 ## Configuration locale
-
 ```bash
 # Variables d'environnement
 cp .env.example .env
